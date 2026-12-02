@@ -136,7 +136,7 @@ Every merged PR is a slide in the archive. I keep the collection tidy —
 
 <!-- DATA-TABLES:START -->
 
-**Synced** `2026-12-01 05:54 UTC` · **Source** GitHub GraphQL API
+**Synced** `2026-12-02 03:05 UTC` · **Source** GitHub GraphQL API
 
 #### Repositories
 
@@ -153,23 +153,23 @@ Every merged PR is a slide in the archive. I keep the collection tidy —
 
 | Month | NOV | DEC | JAN | FEB | MAR | APR | MAY | JUN | JUL | AUG | SEP | OCT | NOV | DEC |
 | :-- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| Count | 0 | 55 | 93 | 18 | 3 | 15 | 12 | 9 | 138 | 418 | 497 | 244 | 35 | 0 |
+| Count | 0 | 55 | 93 | 18 | 3 | 15 | 11 | 9 | 138 | 418 | 497 | 244 | 35 | 0 |
 
 #### Contributions by weekday
 
 | Day | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | :-- | --: | --: | --: | --: | --: | --: | --: |
-| Count | 159 | 248 | 311 | 197 | 231 | 180 | 211 |
+| Count | 159 | 248 | 311 | 197 | 231 | 179 | 211 |
 
 #### Contribution mix
 
 | Type | Count | Share |
 | :-- | --: | --: |
-| Commits | 1,421 | 92.5% |
+| Commits | 1,420 | 92.4% |
 | Pull Requests | 42 | 2.7% |
 | Issues | 1 | 0.1% |
-| Repos Created | 73 | 4.7% |
-| **Total** | **1,537** | **100%** |
+| Repos Created | 73 | 4.8% |
+| **Total** | **1,536** | **100%** |
 
 #### Languages
 
@@ -190,25 +190,25 @@ Every merged PR is a slide in the archive. I keep the collection tidy —
 
 | Project | Stars | Merged | Open | Closed |
 | :-- | --: | --: | --: | --: |
-| [storybookjs/storybook](https://github.com/storybookjs/storybook) | 91,813 | 0 | 0 | 1 |
-| [remix-run/react-router](https://github.com/remix-run/react-router) | 56,656 | 0 | 1 | 0 |
-| [PostHog/posthog](https://github.com/PostHog/posthog) | 41,263 | 0 | 0 | 1 |
-| [meta/astryx](https://github.com/meta/astryx) | 34,159 | 1 | 0 | 2 |
-| [refined-github/refined-github](https://github.com/refined-github/refined-github) | 32,562 | 0 | 0 | 1 |
-| [GitbookIO/gitbook](https://github.com/GitbookIO/gitbook) | 29,117 | 0 | 0 | 1 |
-| [biomejs/biome](https://github.com/biomejs/biome) | 26,278 | 0 | 0 | 1 |
-| [vitest-dev/vitest](https://github.com/vitest-dev/vitest) | 17,566 | 0 | 0 | 1 |
-| [corsairdev/corsair](https://github.com/corsairdev/corsair) | 15,605 | 1 | 0 | 0 |
-| [shuding/nextra](https://github.com/shuding/nextra) | 13,952 | 0 | 1 | 0 |
-| [adambard/learnxinyminutes-docs](https://github.com/adambard/learnxinyminutes-docs) | 12,393 | 1 | 0 | 0 |
-| [superplanehq/superplane](https://github.com/superplanehq/superplane) | 10,250 | 0 | 0 | 1 |
-| [CoreBunch/Instatic](https://github.com/CoreBunch/Instatic) | 9,170 | 0 | 1 | 0 |
-| [supabase/agent-skills](https://github.com/supabase/agent-skills) | 3,170 | 0 | 3 | 0 |
-| [mdn/translated-content](https://github.com/mdn/translated-content) | 2,052 | 1 | 0 | 0 |
+| [storybookjs/storybook](https://github.com/storybookjs/storybook) | 91,844 | 0 | 0 | 1 |
+| [remix-run/react-router](https://github.com/remix-run/react-router) | 56,660 | 0 | 1 | 0 |
+| [PostHog/posthog](https://github.com/PostHog/posthog) | 41,291 | 0 | 0 | 1 |
+| [meta/astryx](https://github.com/meta/astryx) | 34,324 | 1 | 0 | 2 |
+| [refined-github/refined-github](https://github.com/refined-github/refined-github) | 32,566 | 0 | 0 | 1 |
+| [GitbookIO/gitbook](https://github.com/GitbookIO/gitbook) | 29,118 | 0 | 0 | 1 |
+| [biomejs/biome](https://github.com/biomejs/biome) | 26,289 | 0 | 0 | 1 |
+| [vitest-dev/vitest](https://github.com/vitest-dev/vitest) | 17,583 | 0 | 0 | 1 |
+| [corsairdev/corsair](https://github.com/corsairdev/corsair) | 15,604 | 1 | 0 | 0 |
+| [shuding/nextra](https://github.com/shuding/nextra) | 13,954 | 0 | 1 | 0 |
+| [adambard/learnxinyminutes-docs](https://github.com/adambard/learnxinyminutes-docs) | 12,394 | 1 | 0 | 0 |
+| [superplanehq/superplane](https://github.com/superplanehq/superplane) | 10,255 | 0 | 0 | 1 |
+| [CoreBunch/Instatic](https://github.com/CoreBunch/Instatic) | 9,172 | 0 | 1 | 0 |
+| [supabase/agent-skills](https://github.com/supabase/agent-skills) | 3,177 | 0 | 3 | 0 |
+| [mdn/translated-content](https://github.com/mdn/translated-content) | 2,053 | 1 | 0 | 0 |
 | [Portabase/portabase](https://github.com/Portabase/portabase) | 1,951 | 1 | 0 | 0 |
-| [saas-js/saas-ui](https://github.com/saas-js/saas-ui) | 1,658 | 0 | 0 | 1 |
-| [pdovhomilja/nextcrm-app](https://github.com/pdovhomilja/nextcrm-app) | 747 | 1 | 0 | 0 |
-| [PostHog/posthog-js](https://github.com/PostHog/posthog-js) | 706 | 0 | 0 | 1 |
+| [saas-js/saas-ui](https://github.com/saas-js/saas-ui) | 1,659 | 0 | 0 | 1 |
+| [pdovhomilja/nextcrm-app](https://github.com/pdovhomilja/nextcrm-app) | 749 | 1 | 0 | 0 |
+| [PostHog/posthog-js](https://github.com/PostHog/posthog-js) | 708 | 0 | 0 | 1 |
 | [runvendo/vendo](https://github.com/runvendo/vendo) | 643 | 0 | 0 | 1 |
 
 #### Streaks
@@ -217,8 +217,8 @@ Every merged PR is a slide in the archive. I keep the collection tidy —
 | :-- | --: |
 | Current streak | 0 days |
 | Longest streak | 22 days |
-| Active days (last year) | 157 |
-| Total contributions | 1,537 |
+| Active days (last year) | 156 |
+| Total contributions | 1,536 |
 
 <!-- DATA-TABLES:END -->
 
