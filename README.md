@@ -136,7 +136,7 @@ Every merged PR is a slide in the archive. I keep the collection tidy —
 
 <!-- DATA-TABLES:START -->
 
-**Synced** `2026-12-12 02:37 UTC` · **Source** GitHub GraphQL API
+**Synced** `2026-12-12 18:34 UTC` · **Source** GitHub GraphQL API
 
 #### Repositories
 
@@ -153,23 +153,23 @@ Every merged PR is a slide in the archive. I keep the collection tidy —
 
 | Month | DEC | JAN | FEB | MAR | APR | MAY | JUN | JUL | AUG | SEP | OCT | NOV | DEC |
 | :-- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| Count | 47 | 93 | 18 | 3 | 15 | 11 | 9 | 138 | 418 | 497 | 248 | 35 | 47 |
+| Count | 47 | 93 | 18 | 3 | 15 | 11 | 9 | 138 | 418 | 497 | 248 | 35 | 48 |
 
 #### Contributions by weekday
 
 | Day | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | :-- | --: | --: | --: | --: | --: | --: | --: |
-| Count | 159 | 257 | 311 | 202 | 235 | 190 | 225 |
+| Count | 159 | 257 | 311 | 202 | 235 | 190 | 226 |
 
 #### Contribution mix
 
 | Type | Count | Share |
 | :-- | --: | --: |
-| Commits | 1,464 | 92.7% |
+| Commits | 1,465 | 92.7% |
 | Pull Requests | 42 | 2.7% |
 | Issues | 1 | 0.1% |
 | Repos Created | 72 | 4.6% |
-| **Total** | **1,579** | **100%** |
+| **Total** | **1,580** | **100%** |
 
 #### Languages
 
@@ -189,35 +189,35 @@ Every merged PR is a slide in the archive. I keep the collection tidy —
 
 | Project | Stars | Merged | Open | Closed |
 | :-- | --: | --: | --: | --: |
-| [storybookjs/storybook](https://github.com/storybookjs/storybook) | 91,960 | 0 | 0 | 1 |
-| [remix-run/react-router](https://github.com/remix-run/react-router) | 56,664 | 0 | 1 | 0 |
-| [PostHog/posthog](https://github.com/PostHog/posthog) | 41,510 | 0 | 0 | 1 |
-| [meta/astryx](https://github.com/meta/astryx) | 36,004 | 1 | 0 | 2 |
-| [refined-github/refined-github](https://github.com/refined-github/refined-github) | 32,624 | 0 | 0 | 1 |
-| [GitbookIO/gitbook](https://github.com/GitbookIO/gitbook) | 29,125 | 0 | 0 | 1 |
-| [biomejs/biome](https://github.com/biomejs/biome) | 26,431 | 0 | 0 | 1 |
-| [vitest-dev/vitest](https://github.com/vitest-dev/vitest) | 17,671 | 0 | 0 | 1 |
+| [storybookjs/storybook](https://github.com/storybookjs/storybook) | 91,936 | 0 | 0 | 1 |
+| [remix-run/react-router](https://github.com/remix-run/react-router) | 56,668 | 0 | 1 | 0 |
+| [PostHog/posthog](https://github.com/PostHog/posthog) | 41,524 | 0 | 0 | 1 |
+| [meta/astryx](https://github.com/meta/astryx) | 36,067 | 1 | 0 | 2 |
+| [refined-github/refined-github](https://github.com/refined-github/refined-github) | 32,627 | 0 | 0 | 1 |
+| [GitbookIO/gitbook](https://github.com/GitbookIO/gitbook) | 29,126 | 0 | 0 | 1 |
+| [biomejs/biome](https://github.com/biomejs/biome) | 26,424 | 0 | 0 | 1 |
+| [vitest-dev/vitest](https://github.com/vitest-dev/vitest) | 17,659 | 0 | 0 | 1 |
 | [corsairdev/corsair](https://github.com/corsairdev/corsair) | 15,579 | 1 | 0 | 0 |
-| [shuding/nextra](https://github.com/shuding/nextra) | 13,958 | 0 | 1 | 0 |
+| [shuding/nextra](https://github.com/shuding/nextra) | 13,959 | 0 | 1 | 0 |
 | [adambard/learnxinyminutes-docs](https://github.com/adambard/learnxinyminutes-docs) | 12,394 | 1 | 0 | 0 |
-| [superplanehq/superplane](https://github.com/superplanehq/superplane) | 10,428 | 0 | 0 | 1 |
-| [CoreBunch/Instatic](https://github.com/CoreBunch/Instatic) | 9,196 | 0 | 1 | 0 |
-| [supabase/agent-skills](https://github.com/supabase/agent-skills) | 3,230 | 0 | 3 | 0 |
-| [mdn/translated-content](https://github.com/mdn/translated-content) | 2,055 | 1 | 0 | 0 |
-| [Portabase/portabase](https://github.com/Portabase/portabase) | 1,967 | 1 | 0 | 0 |
+| [superplanehq/superplane](https://github.com/superplanehq/superplane) | 10,436 | 0 | 0 | 1 |
+| [CoreBunch/Instatic](https://github.com/CoreBunch/Instatic) | 9,195 | 0 | 1 | 0 |
+| [supabase/agent-skills](https://github.com/supabase/agent-skills) | 3,229 | 0 | 3 | 0 |
+| [mdn/translated-content](https://github.com/mdn/translated-content) | 2,056 | 1 | 0 | 0 |
+| [Portabase/portabase](https://github.com/Portabase/portabase) | 1,968 | 1 | 0 | 0 |
 | [saas-js/saas-ui](https://github.com/saas-js/saas-ui) | 1,658 | 0 | 0 | 1 |
 | [pdovhomilja/nextcrm-app](https://github.com/pdovhomilja/nextcrm-app) | 755 | 1 | 0 | 0 |
 | [PostHog/posthog-js](https://github.com/PostHog/posthog-js) | 727 | 0 | 0 | 1 |
-| [hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements) | 669 | 1 | 0 | 0 |
+| [hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements) | 670 | 1 | 0 | 0 |
 
 #### Streaks
 
 | Metric | Value |
 | :-- | --: |
-| Current streak | 3 days |
+| Current streak | 4 days |
 | Longest streak | 22 days |
-| Active days (last year) | 162 |
-| Total contributions | 1,579 |
+| Active days (last year) | 163 |
+| Total contributions | 1,580 |
 
 <!-- DATA-TABLES:END -->
 
