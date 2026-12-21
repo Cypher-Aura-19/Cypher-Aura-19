@@ -136,7 +136,7 @@ Every merged PR is a slide in the archive. I keep the collection tidy —
 
 <!-- DATA-TABLES:START -->
 
-**Synced** `2026-12-21 00:31 UTC` · **Source** GitHub GraphQL API
+**Synced** `2026-12-21 10:54 UTC` · **Source** GitHub GraphQL API
 
 #### Repositories
 
@@ -189,26 +189,26 @@ Every merged PR is a slide in the archive. I keep the collection tidy —
 
 | Project | Stars | Merged | Open | Closed |
 | :-- | --: | --: | --: | --: |
-| [storybookjs/storybook](https://github.com/storybookjs/storybook) | 92,010 | 0 | 0 | 1 |
-| [remix-run/react-router](https://github.com/remix-run/react-router) | 56,671 | 0 | 1 | 0 |
-| [PostHog/posthog](https://github.com/PostHog/posthog) | 41,673 | 0 | 0 | 1 |
-| [meta/astryx](https://github.com/meta/astryx) | 36,826 | 1 | 0 | 2 |
-| [refined-github/refined-github](https://github.com/refined-github/refined-github) | 32,661 | 0 | 0 | 1 |
-| [GitbookIO/gitbook](https://github.com/GitbookIO/gitbook) | 29,133 | 0 | 0 | 1 |
-| [biomejs/biome](https://github.com/biomejs/biome) | 26,434 | 0 | 0 | 1 |
+| [storybookjs/storybook](https://github.com/storybookjs/storybook) | 92,014 | 0 | 0 | 1 |
+| [remix-run/react-router](https://github.com/remix-run/react-router) | 56,672 | 0 | 1 | 0 |
+| [PostHog/posthog](https://github.com/PostHog/posthog) | 41,684 | 0 | 0 | 1 |
+| [meta/astryx](https://github.com/meta/astryx) | 36,873 | 1 | 0 | 2 |
+| [refined-github/refined-github](https://github.com/refined-github/refined-github) | 32,663 | 0 | 0 | 1 |
+| [GitbookIO/gitbook](https://github.com/GitbookIO/gitbook) | 29,155 | 0 | 0 | 1 |
+| [biomejs/biome](https://github.com/biomejs/biome) | 26,441 | 0 | 0 | 1 |
 | [vitest-dev/vitest](https://github.com/vitest-dev/vitest) | 17,639 | 0 | 0 | 1 |
 | [corsairdev/corsair](https://github.com/corsairdev/corsair) | 15,565 | 1 | 0 | 0 |
-| [shuding/nextra](https://github.com/shuding/nextra) | 13,956 | 0 | 1 | 0 |
+| [shuding/nextra](https://github.com/shuding/nextra) | 13,957 | 0 | 1 | 0 |
 | [adambard/learnxinyminutes-docs](https://github.com/adambard/learnxinyminutes-docs) | 12,402 | 1 | 0 | 0 |
-| [superplanehq/superplane](https://github.com/superplanehq/superplane) | 10,614 | 0 | 0 | 1 |
-| [CoreBunch/Instatic](https://github.com/CoreBunch/Instatic) | 9,216 | 0 | 0 | 1 |
-| [supabase/agent-skills](https://github.com/supabase/agent-skills) | 3,260 | 0 | 3 | 0 |
+| [superplanehq/superplane](https://github.com/superplanehq/superplane) | 10,615 | 0 | 0 | 1 |
+| [CoreBunch/Instatic](https://github.com/CoreBunch/Instatic) | 9,222 | 0 | 0 | 1 |
+| [supabase/agent-skills](https://github.com/supabase/agent-skills) | 3,263 | 0 | 3 | 0 |
 | [mdn/translated-content](https://github.com/mdn/translated-content) | 2,059 | 1 | 0 | 0 |
-| [Portabase/portabase](https://github.com/Portabase/portabase) | 1,983 | 1 | 0 | 0 |
+| [Portabase/portabase](https://github.com/Portabase/portabase) | 1,986 | 1 | 0 | 0 |
 | [saas-js/saas-ui](https://github.com/saas-js/saas-ui) | 1,658 | 0 | 0 | 1 |
 | [pdovhomilja/nextcrm-app](https://github.com/pdovhomilja/nextcrm-app) | 759 | 1 | 0 | 0 |
 | [PostHog/posthog-js](https://github.com/PostHog/posthog-js) | 726 | 0 | 0 | 1 |
-| [hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements) | 694 | 1 | 0 | 0 |
+| [hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements) | 700 | 1 | 0 | 0 |
 
 #### Streaks
 
