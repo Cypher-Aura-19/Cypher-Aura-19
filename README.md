@@ -136,7 +136,7 @@ Every merged PR is a slide in the archive. I keep the collection tidy —
 
 <!-- DATA-TABLES:START -->
 
-**Synced** `2026-12-22 19:28 UTC` · **Source** GitHub GraphQL API
+**Synced** `2026-12-23 01:29 UTC` · **Source** GitHub GraphQL API
 
 #### Repositories
 
@@ -189,14 +189,14 @@ Every merged PR is a slide in the archive. I keep the collection tidy —
 
 | Project | Stars | Merged | Open | Closed |
 | :-- | --: | --: | --: | --: |
-| [storybookjs/storybook](https://github.com/storybookjs/storybook) | 92,066 | 0 | 0 | 1 |
+| [storybookjs/storybook](https://github.com/storybookjs/storybook) | 92,071 | 0 | 0 | 1 |
 | [remix-run/react-router](https://github.com/remix-run/react-router) | 56,675 | 0 | 1 | 0 |
-| [PostHog/posthog](https://github.com/PostHog/posthog) | 41,730 | 0 | 0 | 1 |
-| [meta/astryx](https://github.com/meta/astryx) | 37,015 | 1 | 0 | 2 |
-| [refined-github/refined-github](https://github.com/refined-github/refined-github) | 32,675 | 0 | 0 | 1 |
-| [GitbookIO/gitbook](https://github.com/GitbookIO/gitbook) | 29,159 | 0 | 0 | 1 |
-| [biomejs/biome](https://github.com/biomejs/biome) | 26,496 | 0 | 0 | 1 |
-| [vitest-dev/vitest](https://github.com/vitest-dev/vitest) | 17,674 | 0 | 0 | 1 |
+| [PostHog/posthog](https://github.com/PostHog/posthog) | 41,734 | 0 | 0 | 1 |
+| [meta/astryx](https://github.com/meta/astryx) | 37,032 | 1 | 0 | 2 |
+| [refined-github/refined-github](https://github.com/refined-github/refined-github) | 32,678 | 0 | 0 | 1 |
+| [GitbookIO/gitbook](https://github.com/GitbookIO/gitbook) | 29,158 | 0 | 0 | 1 |
+| [biomejs/biome](https://github.com/biomejs/biome) | 26,500 | 0 | 0 | 1 |
+| [vitest-dev/vitest](https://github.com/vitest-dev/vitest) | 17,675 | 0 | 0 | 1 |
 | [corsairdev/corsair](https://github.com/corsairdev/corsair) | 15,561 | 1 | 0 | 0 |
 | [shuding/nextra](https://github.com/shuding/nextra) | 13,957 | 0 | 1 | 0 |
 | [adambard/learnxinyminutes-docs](https://github.com/adambard/learnxinyminutes-docs) | 12,404 | 1 | 0 | 0 |
