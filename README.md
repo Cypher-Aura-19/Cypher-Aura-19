@@ -136,7 +136,7 @@ Every merged PR is a slide in the archive. I keep the collection tidy —
 
 <!-- DATA-TABLES:START -->
 
-**Synced** `2027-01-02 06:48 UTC` · **Source** GitHub GraphQL API
+**Synced** `2027-01-02 16:26 UTC` · **Source** GitHub GraphQL API
 
 #### Repositories
 
@@ -189,25 +189,25 @@ Every merged PR is a slide in the archive. I keep the collection tidy —
 
 | Project | Stars | Merged | Open | Closed |
 | :-- | --: | --: | --: | --: |
-| [storybookjs/storybook](https://github.com/storybookjs/storybook) | 92,125 | 0 | 0 | 1 |
+| [storybookjs/storybook](https://github.com/storybookjs/storybook) | 92,130 | 0 | 0 | 1 |
 | [remix-run/react-router](https://github.com/remix-run/react-router) | 56,677 | 0 | 1 | 0 |
-| [PostHog/posthog](https://github.com/PostHog/posthog) | 41,881 | 0 | 0 | 1 |
-| [meta/astryx](https://github.com/meta/astryx) | 38,484 | 1 | 0 | 2 |
-| [refined-github/refined-github](https://github.com/refined-github/refined-github) | 32,695 | 0 | 0 | 1 |
-| [GitbookIO/gitbook](https://github.com/GitbookIO/gitbook) | 29,170 | 0 | 0 | 1 |
-| [biomejs/biome](https://github.com/biomejs/biome) | 26,653 | 0 | 0 | 1 |
-| [vitest-dev/vitest](https://github.com/vitest-dev/vitest) | 17,713 | 0 | 0 | 1 |
-| [corsairdev/corsair](https://github.com/corsairdev/corsair) | 15,523 | 1 | 0 | 0 |
-| [shuding/nextra](https://github.com/shuding/nextra) | 13,951 | 0 | 1 | 0 |
-| [adambard/learnxinyminutes-docs](https://github.com/adambard/learnxinyminutes-docs) | 12,409 | 1 | 0 | 0 |
-| [superplanehq/superplane](https://github.com/superplanehq/superplane) | 11,406 | 0 | 0 | 1 |
-| [CoreBunch/Instatic](https://github.com/CoreBunch/Instatic) | 9,252 | 0 | 0 | 1 |
-| [supabase/agent-skills](https://github.com/supabase/agent-skills) | 3,335 | 0 | 3 | 0 |
+| [PostHog/posthog](https://github.com/PostHog/posthog) | 41,888 | 0 | 0 | 1 |
+| [meta/astryx](https://github.com/meta/astryx) | 38,521 | 1 | 0 | 2 |
+| [refined-github/refined-github](https://github.com/refined-github/refined-github) | 32,697 | 0 | 0 | 1 |
+| [GitbookIO/gitbook](https://github.com/GitbookIO/gitbook) | 29,171 | 0 | 0 | 1 |
+| [biomejs/biome](https://github.com/biomejs/biome) | 26,657 | 0 | 0 | 1 |
+| [vitest-dev/vitest](https://github.com/vitest-dev/vitest) | 17,711 | 0 | 0 | 1 |
+| [corsairdev/corsair](https://github.com/corsairdev/corsair) | 15,520 | 1 | 0 | 0 |
+| [shuding/nextra](https://github.com/shuding/nextra) | 13,949 | 0 | 1 | 0 |
+| [adambard/learnxinyminutes-docs](https://github.com/adambard/learnxinyminutes-docs) | 12,408 | 1 | 0 | 0 |
+| [superplanehq/superplane](https://github.com/superplanehq/superplane) | 11,462 | 0 | 0 | 1 |
+| [CoreBunch/Instatic](https://github.com/CoreBunch/Instatic) | 9,254 | 0 | 0 | 1 |
+| [supabase/agent-skills](https://github.com/supabase/agent-skills) | 3,337 | 0 | 3 | 0 |
 | [mdn/translated-content](https://github.com/mdn/translated-content) | 2,061 | 1 | 0 | 0 |
-| [Portabase/portabase](https://github.com/Portabase/portabase) | 2,010 | 1 | 0 | 0 |
+| [Portabase/portabase](https://github.com/Portabase/portabase) | 2,011 | 1 | 0 | 0 |
 | [saas-js/saas-ui](https://github.com/saas-js/saas-ui) | 1,658 | 0 | 0 | 1 |
-| [pdovhomilja/nextcrm-app](https://github.com/pdovhomilja/nextcrm-app) | 764 | 1 | 0 | 0 |
-| [PostHog/posthog-js](https://github.com/PostHog/posthog-js) | 735 | 0 | 0 | 1 |
+| [pdovhomilja/nextcrm-app](https://github.com/pdovhomilja/nextcrm-app) | 765 | 1 | 0 | 0 |
+| [PostHog/posthog-js](https://github.com/PostHog/posthog-js) | 736 | 0 | 0 | 1 |
 | [hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements) | 724 | 1 | 0 | 0 |
 
 #### Streaks
